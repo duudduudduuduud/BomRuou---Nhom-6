@@ -232,10 +232,7 @@ env.bak/
 venv.bak/
 
 
-*.pkl
-*.pickle
 *.joblib
-models/
 
 
 .env
